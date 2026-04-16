@@ -1,0 +1,19 @@
+body {
+    background-color: #f5f7fa;
+}
+
+.card {
+    border-radius: 12px;
+}
+
+.spesa-card {
+    transition: transform 0.2s;
+}
+
+.spesa-card:hover {
+    transform: scale(1.02);
+}
+
+.btn-sm {
+    margin-right: 5px;
+}
